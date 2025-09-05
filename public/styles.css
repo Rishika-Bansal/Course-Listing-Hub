@@ -1,0 +1,129 @@
+/* backend/public/styles.css */
+
+/* Reset and Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7fb;
+    color: #333;
+    padding-bottom: 50px;
+  }
+  
+  header {
+    background-color: #1d3557;
+    color: #fff;
+    padding: 20px 40px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+  
+  nav {
+    margin-top: 10px;
+  }
+  
+  nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  nav a:hover {
+    color: #ffd166;
+  }
+  
+  /* Layout */
+  main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  }
+  
+  main h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #1d3557;
+  }
+  
+  main p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #444;
+  }
+  
+  /* Forms */
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin-top: 20px;
+  }
+  
+  input, button, select {
+    padding: 12px 14px;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  input:focus {
+    border-color: #457b9d;
+    outline: none;
+  }
+  
+  button {
+    background-color: #457b9d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #1d3557;
+  }
+  
+  /* Footer (Optional) */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1d3557;
+    color: #fff;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    header h1 {
+      font-size: 1.8rem;
+    }
+  
+    nav a {
+      display: block;
+      margin: 10px 0;
+    }
+  
+    main {
+      margin: 20px;
+      padding: 15px;
+    }
+  }
+  

@@ -1,0 +1,60 @@
+<!-- backend/public/enroll.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Campalin | Enroll</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to Campalin Course Listing Hub</h1>
+    <h2>Enroll in a Course</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="enroll.html">Enroll</a>
+      <a href="certificate.html">Certificate</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+
+    <h2 style="text-align: center;">✨ Start Your Learning Journey – Enroll Now!</h2><br>
+Ready to upgrade your skills and shape your future in tech? Enroll in our industry-relevant 
+programming courses today and take the first step toward becoming a confident and job-ready 
+developer. Whether you're passionate about building websites, developing apps, analyzing data, 
+or automating tasks, our expert-curated courses are designed to give you real-world skills 
+that employers value. Learn trending languages like Python, JavaScript, Java, C++, and many 
+more at your own pace with hands-on projects, mentor support, and lifetime access.<br><br>
+
+By enrolling, you'll gain: <br>
+✅ In-demand tech skills <br>
+✅ Industry-recognized Certificate of Completion <br>
+✅ Portfolio-building project experience <br>
+✅ A step closer to internships, freelancing, or job opportunities <br> 
+✅ A training certificate, completion certificate and certificate of appreciation <br><br>
+
+Don’t wait for opportunities—create them. Fill out the enrollment form now and begin your journey with <br>
+Campalin Innovations Pvt. Ltd. — where learning meets innovation!
+
+    
+    <form action="/enroll-action" method="POST">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <label for="">Choose course: </label>
+        <select>
+            <option value="Web Development">Web Development</option>
+            <option value="App Development">App Development</option>
+            <option value="Data Science and Analytics">Data Science and Analytics</option>
+            <option value="System Programming and Performance">System Programming and Performance</option>
+            <option value="DevOps and Automation">DevOps and Automation</option>
+        </select> 
+        <label> <input type="checkbox" name="remember"> Remember Me </label>
+        <button type="submit">Enroll</button>
+      </form>
+  </main>
+</body>
+</html>
